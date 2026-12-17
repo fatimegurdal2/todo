@@ -30,3 +30,16 @@ A full-stack task management and reminder web application featuring a Notion-sty
    ```bash
    git clone https://github.com/fatimegurdal2/todo.git
    cd todo
+   ```
+
+2. **Add the environment variables:** copy `backend/.env.example` to `backend/.env` and fill in your own Supabase and email settings.
+
+3. **Start the app with Docker Compose:**
+   ```bash
+   docker compose up -d --build
+   ```
+   The frontend runs at http://localhost:8080 and the reminder service at http://localhost:5001.
+
+## 👩‍💻 Author
+
+**Fatime Gürdal** · [GitHub](https://github.com/fatimegurdal2) · [LinkedIn](https://www.linkedin.com/in/fatimegurdal2)
