@@ -2,6 +2,8 @@
 
 A full-stack task management and reminder web application featuring a Notion-style Kanban board (Frontend) and a background Node.js service for email notifications (Backend), deployed with Docker and Vercel.
 
+**Live demo:** https://todo-fatime.vercel.app
+
 ## ✨ Key Features
 
 * **Kanban Workflow:** Organize tasks across stages with a clean Notion-inspired board interface.
@@ -26,5 +28,5 @@ A full-stack task management and reminder web application featuring a Notion-sty
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/fatimegurdal2-rgb/todo.git](https://github.com/fatimegurdal2-rgb/todo.git)
+   git clone https://github.com/fatimegurdal2/todo.git
    cd todo
